@@ -1,1 +1,16 @@
-Welcome to the oa wiki!
+# Welcome to the Wiki of the Single Source Publishing Community
+
+As you will find out yourself this community on scholarly single source publishing is just about to develop.
+
+Right now we are working on a **mission statement** so that you know why we do this and why this could be your community, too.
+
+Next we want to set up a **small but fine home page** with explanations and invitations so that you know how to participate here.
+
+The center of it all is and will be the **discussion page** of this project. That's the place where the beat goes on! There, we and you can show and tell, what we do, ask and answer questions and inform each other about new projects out the on the crazy and ever changing internet.
+
+We kindly ask you to be patient as all of this will take some time. If you **want to help** please let us know!
+
+
+
+
+
