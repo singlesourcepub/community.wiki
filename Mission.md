@@ -1,4 +1,4 @@
-The Single Source Publishing Community (SSPC) is a network stakeholders from the Open Science community that are interested in Single Source Publishing (SSP) for scholarly purposes. 
+The Single Source Publishing Community (SSPC) is a network stakeholders from the Open Science community that are interested in [Single Source Publishing](https://en.wikipedia.org/wiki/Single-source_publishing) (SSP) for scholarly purposes. 
 
 > Single Source Publishing is an approach to publishing workflows to easily produce diverse publication output formats from only a single data source – e.g., from one dataset in Markdown or XML to make a multi-format publications as HTML, PDF, and JATS/XML, etc.
 
