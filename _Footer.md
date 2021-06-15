@@ -1,1 +1,1 @@
-SSPC - [Discussion](https://github.com/singlesourcepub/community/discussions) | Web
+#SSSPC - [Discussion](https://github.com/singlesourcepub/community/discussions) | ['Web](https://singlesourcepub.github.io/community/)
