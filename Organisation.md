@@ -21,5 +21,11 @@ Goals for stakeholder groups?
 1. Profile their work
 1. Enable SSP workflows
 1. Understand the benefits of SSP
+
+Skills require in community to deliver on goals for stakeholders?
+
+1. Organise events
+1. Provide production ready workflows
+1. Research and publish
  
  
