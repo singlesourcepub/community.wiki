@@ -26,6 +26,6 @@ Skills require in community to deliver on goals for stakeholders?
 
 1. Organise events
 1. Provide production ready workflows
-1. Research and publish
+1. Research, publish, and advocate
  
  
