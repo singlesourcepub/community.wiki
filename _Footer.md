@@ -1,1 +1,1 @@
-SSSPC — All content (c) The Authors 2021, Licensed as Creative Commons — Attribution-ShareAlike 4.0 International ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ast)) from this [Github repository](https://github.com/singlesourcepub/community). 
+SSSPC — All content © The Authors 2021, Licensed as Creative Commons — Attribution-ShareAlike 4.0 International ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ast)) from this [Github repository](https://github.com/singlesourcepub/community). 
