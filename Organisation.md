@@ -30,7 +30,7 @@ Skills require in community to deliver on goals for stakeholders?
  
 ## UX Personas
 
-### UX: How it works
+### UX: How it works - @mrchristian boiled down version
 
 User Experience (UX) analysis method works by describing user groups and defining these as personas. Needs and problems are then assigned to the personas and the UX process is to storyboard the personas 'experience' with say your website to see how to satisfy these personas and what **questions** arise. It is the _answer to these questions_ that then defines the parameters of the required brand.
 
