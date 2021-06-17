@@ -32,7 +32,9 @@ Skills require in community to deliver on goals for stakeholders?
 
 ### UX: How it works - [@mrchristian](https://github.com/mrchristian) boiled down version
 
-User Experience (UX) analysis method works by describing user groups and defining these as personas. Needs and problems are then assigned to the personas and the UX process is to storyboard the personas 'experience' with say your website to see how to satisfy these personas and what **questions** arise. It is the _answer to these questions_ that then defines the parameters of the required brand.
+User Experience (UX) analysis method works by describing user groups and defining these as personas. Needs and problems are then assigned to the personas and the UX process is to storyboard the personas 'experience' with say your website to see how to satisfy these personas and what **questions** arise. 
+
+It is the _answers to these questions_ that then defines the parameters of the required brand.
 
 **Example process**
 
@@ -49,4 +51,20 @@ User Experience (UX) analysis method works by describing user groups and definin
 1. User: OA publisher who wants to implement or better implement SSP
 1. Learner: Open Science community member who want to understand the benefits of SSP
 
+1. Maker
 
+* Wants: Users to test their system; Peers to feedback on research  
+* Problems: Technical problems; Support from Open Science community
+* Storyboard: Finds SSPC on Twitter; reads discussion; signs up to present at 'show & tell'
+
+1. User
+
+* Wants: Implement an SSP solution from scratch; Implement an improvement to existing SSP 'in production system'
+* Problems: Evaluating systems available; Finding research on their implementation question; Finding recommendations from other users
+* Storyboard: User is looking to implement new SSP system for university press; A reccomendation is made to visit SSPC website to learn about SSP options; joins discussions to look for answers to questions; finds older discussion covering topics needed.
+
+1. Learner
+
+* Wants: Wants to understand the benefits of SSP for Open Science considerations of the whole research lifecycle 
+* Problems: Encounters reports only available in PDF licensed as CC BY-SA 4.0 and wants to reuse, but has to copy-paste out content, which is lossy, and would prefer a reliable reusable format to be available.
+* Storyboard: Finds SSPC
