@@ -12,9 +12,9 @@ Three frameworks are suggested for use in building a mission statement and guidi
 
 Stakeholders
 
-1. FOSS publishing projects
-1. Independent Open Access publishers
-1. Open Science Community
+1. FOSS SSP publishing projects
+1. An Open Access publisher who wanst to implement SSP
+1. Open Science Community who want to learn about SSP
 
 Goals for stakeholder groups?
 
@@ -28,4 +28,8 @@ Skills require in community to deliver on goals for stakeholders?
 1. Provide production ready workflows
 1. Research, publish, and advocate
  
- 
+## UX Personas
+
+1. Maker: SSP Project team member
+1. User: OA publisher who wants to implement or better implement SSP
+1. Learner: Open Science community member who want to understand the benefits of SSP
