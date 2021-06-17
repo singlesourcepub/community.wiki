@@ -30,6 +30,23 @@ Skills require in community to deliver on goals for stakeholders?
  
 ## UX Personas
 
+### UX: How it works
+
+User Experience (UX) analysis method works by describing user groups and defining these as personas. Needs and problems are then assigned to the personas and the UX process is to storyboard the personas 'experience' with say your website to see how to satisfy these personas and what **questions** arise. It is the _answer to these questions_ that then defines the parameters of the required brand.
+
+**Example process**
+
+* Persona: name (define)
+* Wants - list
+* Problem - list
+* Storyboards
+* Test: Does what is produced, messaged - facilitate the persona’s requirements
+* Rinse-repeat
+
+### SSPC Personas
+
 1. Maker: SSP Project team member
 1. User: OA publisher who wants to implement or better implement SSP
 1. Learner: Open Science community member who want to understand the benefits of SSP
+
+
