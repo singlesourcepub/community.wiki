@@ -1,10 +1,15 @@
 # Mission development
 
-Three frameworks are suggested for use in building a mission statement and guiding the community development:
+These frameworks are suggested for use in building a mission statement and guiding the community development:
 
+1. Ideas and challenges in sector: Our priority areas / questions (need a framework(s) for this part)
 1. **Strategy development process:** [It Takes a Village (ITV)](https://www.lyrasis.org/programs/Documents/ITAV_Interactive_Guidebook.pdf): Open Source Software Sustainability. A Guidebook for Programs Serving Cultural and Scientific Heritage February 2018.
-2. **UX Personas:** defining needs and problems, and storyboarding these personas. [UX bootcamp 2017](https://blog.prototypr.io/https-blog-prototypr-io-ux-bootcamp-3/home). 
-3. Learning from Open Science peers on inclusion and knowledge justice: e.g., The Turing Way, **add more** …
+1. **UX Personas:** defining needs and problems, and storyboarding these personas. [UX bootcamp 2017](https://blog.prototypr.io/https-blog-prototypr-io-ux-bootcamp-3/home). 
+1. Learning from Open Science peers on inclusion and knowledge justice: e.g., The Turing Way, COPIM, **add more** …
+
+## Ideas and challenges: Our priority areas / questions
+
+* New challenges of Open Science publishing for SSP: 1. The inevitable move away from the dominanace 17C Printed research paper; 2. Connected and compuational publishing.
 
 ## ITV
 
