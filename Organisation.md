@@ -5,7 +5,7 @@ These frameworks are suggested for use in building a mission statement and guidi
 1. Ideas and challenges in sector: Our priority areas / questions (need a framework(s) for this part)
 1. **Strategy development process:** [It Takes a Village (ITV)](https://www.lyrasis.org/programs/Documents/ITAV_Interactive_Guidebook.pdf): Open Source Software Sustainability. A Guidebook for Programs Serving Cultural and Scientific Heritage February 2018.
 1. **UX Personas:** defining needs and problems, and storyboarding these personas. [UX bootcamp 2017](https://blog.prototypr.io/https-blog-prototypr-io-ux-bootcamp-3/home). 
-1. Learning from Open Science peers on inclusion and knowledge justice: e.g., The Turing Way, COPIM, **add more** …
+1. Learning from Open Science peers on inclusion and knowledge justice: e.g., The Turing Way, COPIM, [JOSS](https://joss.theoj.org/about#code_of_conduct) **add more** …
 
 ## Ideas and challenges: Our priority areas / questions
 
