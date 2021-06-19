@@ -25,3 +25,19 @@ Specs:
 * Describe Goals
 * Demonstrate commitments to accessibility, diversity, and equality - pint to CoC or Ethics
 * How organised and link to who - transparency
+
+## Text
+
+Hello World! Welcome to the Single Source Publishing Community :-) 
+
+#SSPC
+
+A meeting place for researchers, publishers, software developers, and Open Science practioners to help get Single Source Publishing technology working better for Open Access, Open Science, and Bibliodiversity.
+
+
+
+
+
+
+ 
+
