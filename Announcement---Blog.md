@@ -36,7 +36,7 @@ The Single Source Publishing Community (SSPC) is focused on scholarly publishing
 
 The community is motivated by two questions: firstly, wanting to see Open Access literature and Open Science research outputs liberated; and secondly, bringing together the different _camps_ in publishing – whether around formats, tooling, or workflows. As a techno/social community we see open-source technologies for SSP as an important building block for efficient workflows, interoperability, and a richer computational environment to put research to work. The idea for SSPC came about at a session at the [Barcamp Open Science](https://www.zbw-mediatalk.eu/2021/04/barcamp-open-science-2021-opening-up-new-perspectives/) Berlin 2021. 
 
-A number of activities are organised by the community: a disscussion board to act as a place for Q&As and organisation; as monthly SSPC 'Show & Tell' where SSP community members will be invited to show of products, projects, and research; and lastly occasional BarCamps / Book-dashed aimed at publishing guides to key SSP topics.
+A number of activities are organised by the community: a discussion board to act as a place for Q&As and organisation; as monthly SSPC 'Show & Tell' where SSP community members will be invited to show of products, projects, and research; and lastly occasional BarCamps / Book-dashed aimed at publishing guides to key SSP topics.
 
 
 
