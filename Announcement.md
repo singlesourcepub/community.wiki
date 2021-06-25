@@ -23,16 +23,24 @@ Specs:
   * Endorse and part of movement
   * Challenges for SSP
 * Describe Goals
-* Demonstrate commitments to accessibility, diversity, and equality - pint to CoC or Ethics
+* Demonstrate commitments to accessibility, diversity, and equality - point to CoC or Ethics
 * How organised and link to who - transparency
 
 ## Text
 
-Launch Announcement! The Single Source Publishing Community
+Launch Announcement! The Single Source Publishing Community - June 2021
 
 #SSPC 
 
-A meeting place for researchers, publishers, software developers, and Open Science practioners to help get Single Source Publishing technology working better for Open Access, Open Science, and Bibliodiversity.
+The Single Source Publishing Community (SSPC) is focused on scholarly publishing and is a meeting place for researchers, publishers, software developers, and open research practioners to help get Single Source Publishing (SSP) technology working better for Open Access, Open Science, and [Bibliodiversity](https://genr.eu/wp/decolonizing-scholarly-communications-through-bibliodiversity/). Drop in on our discussion board, join the monthly show 'n' tells on Twitch, or become a member.
+
+The community is motivated by wanting to see Open Access literature and Open Science research outputs liberated. As a techno/social community we see open-source technologies for SSP as an important building block for efficient workflows, interoperablility, and a richer computational environment to put research to work. The idea for SSPC came about at a session at the [Barcamp Open Science](https://www.zbw-mediatalk.eu/2021/04/barcamp-open-science-2021-opening-up-new-perspectives/) Berlin 2021.
+Barcamp Open Science
+
+
+
+
+
 
 
 
