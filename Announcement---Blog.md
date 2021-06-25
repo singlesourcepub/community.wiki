@@ -28,7 +28,7 @@ Specs:
 
 ## Text
 
-Launch Announcement! The Single Source Publishing Community - June 2021
+Announcing the Single Source Publishing Community Launch! - June 2021
 
 Hashtag [#SSPC](https://twitter.com/search?q=%23SSPC&src=typed_query&f=live) 
 
