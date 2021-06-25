@@ -30,7 +30,7 @@ Specs:
 
 Launch Announcement! The Single Source Publishing Community - June 2021
 
-#SSPC 
+Hashtag [#SSPC](https://twitter.com/search?q=%23SSPC&src=typed_query&f=live) 
 
 The Single Source Publishing Community (SSPC) is focused on scholarly publishing and is a meeting place for researchers, publishers, software developers, and open research practitioners to help get Single Source Publishing (SSP) technology working better for Open Access, Open Science, and [Bibliodiversity](https://genr.eu/wp/decolonizing-scholarly-communications-through-bibliodiversity/). Drop in on our [discussion board](https://github.com/singlesourcepub/community/discussions), join the monthly ['SSPC Show & Tell'](SSPC-Show-&-Tell) sessions on Twitch, or become a [member](Membership).
 
