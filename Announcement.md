@@ -28,7 +28,7 @@ Specs:
 
 ## Text
 
-Hello World! Welcome to the Single Source Publishing Community
+Launch Announcement! The Single Source Publishing Community
 
 #SSPC 
 
