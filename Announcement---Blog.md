@@ -11,6 +11,7 @@ Specs:
 * OA licence - CC 0, attribute, citable source link
 
 ## Outline
+NB: Need to add in Education as a priority and audience
 
 * Make name clear
 * Describe SSP - with example showing benefits
