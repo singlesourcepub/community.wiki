@@ -10,6 +10,7 @@ These frameworks are suggested for use in building a mission statement and guidi
 ## Ideas and challenges: Our priority areas / questions
 
 * New challenges of Open Science publishing for SSP: 1. The inevitable move away from the dominanace 17C Printed research paper; 2. Connected and compuational publishing.
+* Need to bring back in Education as a user group / Persona
 
 ## ITV
 
