@@ -2,7 +2,7 @@
 
 As you will find out yourself this community on scholarly single source publishing is just about to develop.
 
-Right now we are working on a **mission statement** so that you know why we do this and why this could be your community, too.
+Right now we are working on a **[mission statement](Mission)** so that you know why we do this and why this could be your community, too.
 
 Next we want to set up a **[small but fine homepage](https://singlesourcepub.github.io/community/)** with explanations and invitations so that you know how to participate here.
 
