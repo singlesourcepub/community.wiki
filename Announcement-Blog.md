@@ -33,21 +33,33 @@ Announcing the Single Source Publishing Community Launch! - June 2021
 
 Hashtag [#SSPC](https://twitter.com/search?q=%23SSPC&src=typed_query&f=live) 
 
-The Single Source Publishing Community (SSPC) is focused on scholarly publishing and is a meeting place for researchers, educators, publishers, software developers, and open research practitioners to help get Single Source Publishing (SSP) technology working better for Open Access, Open Science, in learning, and for [Bibliodiversity](https://genr.eu/wp/decolonizing-scholarly-communications-through-bibliodiversity/). Drop in on our [discussion board](https://github.com/singlesourcepub/community/discussions), join the monthly ['SSPC Show & Tell'](SSPC-Show-&-Tell) sessions on Twitch, or become a [member](Membership).
+The Single Source Publishing Community (SSPC) is focused on scholarly publishing and is a meeting place for researchers, educators, publishers, and software developers to help Single Source Publishing (SSP) technology to work better for Open Access, Open Science, in learning, and for [Bibliodiversity](https://genr.eu/wp/decolonizing-scholarly-communications-through-bibliodiversity/). Drop in on our [discussion board](https://github.com/singlesourcepub/community/discussions), join the monthly ['SSPC Show & Tell'](SSPC-Show-&-Tell) sessions, or become a [member](Membership).
 
 > Single Source Publishing is an approach to publishing workflows to easily produce diverse publication output formats from only a single data source – e.g., from one dataset in Markdown or XML to make a multi-format publications as HTML, PDF, and JATS/XML, etc.
 
 Insert diagram.
 
-The community is motivated by two questions: firstly, wanting to see Open Access literature, learning materials, and Open Science research outputs liberated; and secondly, bringing together the different _camps_ in publishing – whether around formats, tooling, or workflows. As a techno/social community we see open-source technologies for SSP as an important building block for efficient workflows, interoperability, and a richer computational environment to put research to work. The idea for SSPC came about at a session at the [Barcamp Open Science](https://www.zbw-mediatalk.eu/2021/04/barcamp-open-science-2021-opening-up-new-perspectives/) Berlin 2021. 
+The community is motivated by two questions: 
 
-A number of activities are organised by the community: a discussion board to act as a place for Q&As and coordination; as monthly SSPC 'Show & Tell' where SSP community members will be invited to show of products, projects, and research; and lastly occasional BarCamps / Book-dashed aimed at publishing guides to key SSP topics.
+ - firstly, wanting to see Open Access literature, learning materials, and Open Science research outputs liberated; and 
+ - secondly, bringing together the different _camps_ in publishing – whether around formats, tooling, or workflows. 
 
-The discussion board is the heart of the community. Your welcome to make announcements, share ideas, or if you have a question about publishing use the Q&A section. We practice OpenNoteBook Science (no insider knowledge) as promoted by [Jean Claude Bradley](https://en.wikipedia.org/wiki/Jean-Claude_Bradley), to this end you will also find on the discussion board the planning for the 'Show & Tell' events.  
+As a techno/social community we see open-source technologies for SSP as an important building block for efficient workflows, interoperability, and a richer computational environment to put research and Open Education Resources to work. The idea for SSPC came about at a session at the [Barcamp Open Science](https://www.zbw-mediatalk.eu/2021/04/barcamp-open-science-2021-opening-up-new-perspectives/) Berlin 2021. 
 
-A technological field SSP faces two challenges. Firstly, neither the market or public sector (academia) have not got the basic computational plumbing of documents into a workable and sane state – instead collectively we work with half-baked infrastructures and technologies. Secondly, with Open Science and Scholarship we are entering a welcomed phase where all the digital objects the whole research cycle has to be taken into account – data, smart figures, code, versioning, translations, and PIDs, etc. To add to the complexity we have to add 'literate programming' to the mix – where written text and executable code are side-by-side in a document such as in 'Jupyter Notebooks'.
+A number of activities are organised by the community: 
 
-The SSPC is part of the Open Science and Scholarship movement, which can be seen as in part technical infrastructure but also about a loose set of social considerations around accessibility, diversity, equality, and equity – which are important to address imbalances and bias in academia, in our communities, and globally.
+ - a discussion board to act as a place for Q&As and coordination; 
+ - as monthly SSPC 'Show & Tell' where participants will be invited to show off their products, projects, and research; lastly 
+ - occasional BarCamps / Book Dashes aimed at publishing guides on key SSP topics.
+
+The discussion board is the heart of the community. You're welcome to make announcements, share ideas, or if you have a question about publishing use the Q&A section. We practice OpenNoteBook Science (no insider knowledge) as promoted by [Jean Claude Bradley](https://en.wikipedia.org/wiki/Jean-Claude_Bradley), to this end you will also find on the discussion board the planning for the 'Show & Tell' events.  
+
+A technological field SSP faces two challenges: 
+
+ - Firstly, neither the market or public sector (academia) have not got the basic computational plumbing of document publishing into a workable and sane state – instead collectively we work with half-baked infrastructures and technologies. 
+ - Secondly, with Open Science and Scholarship we are entering a welcomed phase where all the digital objects the whole research cycle has to be taken into account – data, smart figures, code, versioning, translations, and PIDs, etc. To add to the complexity we have to add 'literate programming' to the mix – where written text and executable code are side-by-side in a document such as in 'Jupyter Notebooks'.
+
+The SSPC is part of the Open Science and Scholarship movement, which can be seen as in part being about creating connected technical infrastructure, but also about a loose set of social considerations around – accessibility, diversity, equality, and equity – which are important to address imbalances and bias in academia, in our communities, and globally. The _[UNESCO Recommendations on Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation)_ (See: Draft, CL/4349) demonstrate the connection between Open Science and society.
 
 The community is organised in the style of an academic working group – but with a few _work-in-progress_ principles: working in the spirit of Open Science and Scholarship; organise the community to address diversity and equality; transparency; OpenNoteBook Science; and, full open licencing, attribution, and citation. 
 
