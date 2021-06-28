@@ -1,1 +1,1 @@
-Scholarly Single Source Publishing Community (SSSPC) – [Discussion](https://github.com/singlesourcepub/community/discussions) | ['Web](https://singlesourcepub.github.io/community/)  
+Single Source Publishing Community (SSPC) – [Discussion](https://github.com/singlesourcepub/community/discussions) | ['Web](https://singlesourcepub.github.io/community/)  
