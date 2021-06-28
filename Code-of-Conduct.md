@@ -20,7 +20,7 @@ See [this explanation of the four social rules](https://www.recurse.com/manual#s
 
 ## 2. Unacceptable Behaviour
 
-Examples of unacceptable behaviour by Turing Way community members at any project event or platform include:
+Examples of unacceptable behaviour by SSPC members and participants at any project event or platform include:
 
 * written or verbal comments which have the effect of excluding people on the basis of membership of any specific group
 * causing someone to fear for their safety, such as through stalking, following, or intimidation
