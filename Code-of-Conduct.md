@@ -39,7 +39,7 @@ Examples of unacceptable behaviour by SSPC members and participants at any proje
 ## 3. Consequences of Unacceptable Behaviour
 
 Participants who are asked to stop any inappropriate behaviour are expected to comply immediately.
-This applies to all Turing Way community events and platforms, either online or in-person.
+This applies to all SSPC events and platforms, either online or in-person.
 
 In addition, since our community operates on GitHub there are Terms and Conditions to acceptable behavious set by Github. See: [GitHub Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines).
 
