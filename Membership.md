@@ -6,7 +6,7 @@
 ## How to become a member
 
 1. Agree to the above: Adhere to the SSPC Code of Conduct; and offer to help supporing SSPC activities.
-1. Add your name and ORCID to the members list below.
+1. Add your name and ORCID ID to the members list below.
 
 ## Members
 
