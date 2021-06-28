@@ -45,7 +45,7 @@ A number of activities are organised by the community: a discussion board to act
 
 The discussion board is the heart of the community. Your welcome to make announcements, share ideas, or if you have a question about publishing use the Q&A section. We practice OpenNoteBook Science (no insider knowledge) as promoted by [Jean Claude Bradley](https://en.wikipedia.org/wiki/Jean-Claude_Bradley), to this end you will also find on the dicussion board the planning for the 'Show & Tell' events.  
 
- 
+A technological field SSP faces two challenges. Firstly, neither the market or public sector (academia) have not got the basic computational plumbing of documents into a workable and sane state – instead collectivley we work with half-baked infrastructures and technologies. Secondly, with Open Science and Scholarship we are entering a welcomed phase where all the digital objects the whole research cycle has to be taken into account – data, smart figures, code, revisioning, and PIDs, etc. To add to the complexity we have to add 'literate programming' to the mix – where written text and executable code are side by side in a document such as 'Jupyter Notebooks'.
  
 
 
