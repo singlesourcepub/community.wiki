@@ -12,7 +12,6 @@ The center of it all is and will be the [discussion page](https://github.com/sin
 
 We kindly ask you to be patient as all of this will take some time. If you [want to help](https://github.com/singlesourcepub/community/discussions/2) please let us know!
 
-Please see our community [Code of Conduct](Code-of-Conduct).
 
 
 
