@@ -4,5 +4,5 @@ All code OSI open license compliant. All data CC0. All visual design and fonts o
 
 ## Patent non-aggression
 
-Any Patents used in the community should adhere to OIN Patent non-aggression.
+Any Patents used in the community should adhere to [OIN Patent non-aggression](https://openinventionnetwork.com/).
 
