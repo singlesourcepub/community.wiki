@@ -1,6 +1,6 @@
 # Welcome to the Wiki of the Single Source Publishing Community
 
-`#SSCP`
+`#SSPC`
 
 As you will find out yourself this community on scholarly single source publishing is just about to develop.
 
