@@ -29,6 +29,10 @@ NB: Need to add in Education as a priority and audience
 
 ## Text
 
+![logo](https://raw.githubusercontent.com/singlesourcepub/community/main/ssp-community-logo.png)
+
+*Logo design by [@tarleb](https://github.com/tarleb/)*
+
 Announcing the Single Source Publishing Community Launch! - June 2021
 
 Hashtag [#SSPC](https://twitter.com/search?q=%23SSPC&src=typed_query&f=live) 
