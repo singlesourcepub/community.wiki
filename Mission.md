@@ -5,4 +5,10 @@ The Single Source Publishing Community (SSPC) is a network stakeholders from the
 There are many different approaches to SSP and a variety of benefits of SSP on different aspects of the research lifecycle and a goal of the community is to be a meeting place to exchange ideas from these diverse practices.
 
 The community is open to newcomers and experts. 
+
+A number of activities are organised by the community: 
+
+ - a [discussion board](https://github.com/singlesourcepub/community/discussions) to act as a place for Q&As and coordination; 
+ - as monthly '[SSPC Show & Tell](https://github.com/singlesourcepub/community/wiki/SSPC-Show-&-Tell)' where participants will be invited to show off their products, projects, and research; lastly 
+ - occasional BarCamps / Book Dashes aimed at publishing guides on key SSP topics.
   
