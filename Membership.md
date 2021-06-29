@@ -13,3 +13,5 @@
 Arranged by family name alphabetically:
 
  - Simon Worthington; ORCID ID: [0000-0002-8579-9717](https://orcid.org/0000-0002-8579-9717)
+
+## Notes: should connect up with joining repository and so being visible on Github
