@@ -11,4 +11,5 @@ A number of activities are organised by the community:
  - a [discussion board](https://github.com/singlesourcepub/community/discussions) to act as a place for Q&As and coordination; 
  - as monthly '[SSPC Show & Tell](https://github.com/singlesourcepub/community/wiki/SSPC-Show-&-Tell)' where participants will be invited to show off their products, projects, and research; lastly 
  - occasional BarCamps / Book Dashes aimed at publishing guides on key SSP topics.
-  
+ 
+For more information check our the following | [Wiki](https://github.com/singlesourcepub/community/wiki) | [Discussion](https://github.com/singlesourcepub/community/discussions). 
