@@ -37,8 +37,6 @@ The Single Source Publishing Community (SSPC) is focused on scholarly publishing
 
 > Single Source Publishing is an approach to publishing workflows to easily produce diverse publication output formats from only a single data source – e.g., from one dataset in Markdown or XML to make a multi-format publications as HTML, PDF, and JATS/XML, etc.
 
-Insert diagram.
-
 The community is motivated by two questions: 
 
  - firstly, wanting to see Open Access literature, learning materials, and Open Science research outputs liberated; and 
