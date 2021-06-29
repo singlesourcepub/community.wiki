@@ -11,4 +11,4 @@
 
 ## Members
 
-[Members list](main/CONTRIBUTE.md)
+[Members list](https://github.com/singlesourcepub/community/blob/main/CONTRIBUTE.md)
