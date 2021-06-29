@@ -29,7 +29,7 @@ NB: Need to add in Education as a priority and audience
 
 ## Text
 
-### Announcing the Single Source Publishing Community Launch! - June 2021
+### Announcing the Single Source Publishing Community Launch! - July 2021
 
 ![logo](https://raw.githubusercontent.com/singlesourcepub/community/main/ssp-community-logo.png)
 
