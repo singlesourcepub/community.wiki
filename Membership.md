@@ -11,4 +11,4 @@
 
 ## Members
 
-[Members list](CONTRIBUTE.md)
+[Members list](main/CONTRIBUTE.md)
