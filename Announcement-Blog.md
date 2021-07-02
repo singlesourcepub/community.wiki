@@ -6,7 +6,7 @@ SSPC - 2, July 2021
 
 *Logo design by [@tarleb](https://github.com/tarleb/)*
 
-Hashtag [#SSPC](https://twitter.com/search?q=%23SSPC&src=typed_query&f=live) 
+Hashtag [#SiSoPub](https://twitter.com/search?q=%23SiSoPub&src=typed_query&f=live) 
 
 The Single Source Publishing Community (SSPC) is focused on scholarly publishing and is a meeting place for researchers, educators, publishers, and software developers. The community looks to help Single Source Publishing (SSP) technology to work better for Open Access, Open Science, in learning, and for [Bibliodiversity](https://genr.eu/wp/decolonizing-scholarly-communications-through-bibliodiversity/). Drop in on our [discussion board](https://github.com/singlesourcepub/community/discussions), join the monthly ['SSPC Show & Tell'](SSPC-Show-&-Tell) sessions, or become a [member](Membership).
 
