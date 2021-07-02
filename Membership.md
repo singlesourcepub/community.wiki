@@ -11,4 +11,4 @@
 
 ## Members
 
-[Members list](https://github.com/singlesourcepub/community/blob/main/CONTRIBUTE.md)
+Learn who has already joined the SSPC at the [members list](https://github.com/singlesourcepub/community/blob/main/CONTRIBUTE.md).
