@@ -56,9 +56,9 @@ A number of activities are organised by the community:
 
 The discussion board is the heart of the community. You're welcome to make announcements, share ideas, or if you have a question about publishing use the Q&A section. We practice OpenNoteBook Science (no insider knowledge) as promoted by [Jean Claude Bradley](https://en.wikipedia.org/wiki/Jean-Claude_Bradley), to this end you will also find on the discussion board the planning for the 'Show & Tell' events.  
 
-A technological field SSP faces two challenges: 
+The ope-source technological field of SSP faces two challenges: 
 
- - Firstly, neither the market or public sector (academia) have not got the basic computational plumbing of document publishing into a workable and sane state – instead collectively we work with half-baked infrastructures and technologies. 
+ - Firstly, neither the market (publishers) or public sector (academia) have not got the basic computational plumbing of document publishing into a workable and sane state – instead collectively we work with half-baked infrastructures and technologies. 
  - Secondly, with Open Science and Scholarship we are entering a welcomed phase where all the digital objects the whole research cycle has to be taken into account – data, smart figures, code, versioning, translations, and PIDs, etc. To add to the complexity we have to add 'literate programming' to the mix – where written text and executable code are side-by-side in a document such as in 'Jupyter Notebooks'.
 
 The SSPC is part of the Open Science and Scholarship movement, which can be seen as in part being about creating technical knowledge infrastructure, but also about a loose set of social considerations around – accessibility, diversity, equality, and equity – which are important to address imbalances and bias in academia, in our communities, and globally. The _[UNESCO Recommendations on Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation)_ (See: Draft, CL/4349) demonstrate the connection between Open Science and society.
