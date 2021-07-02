@@ -42,7 +42,7 @@ The open-source technological field of SSP faces two key challenges:
 
 The SSPC is part of the Open Science and Scholarship movement, which can be seen as in part being about creating technical knowledge infrastructure, but also about a loose set of social considerations around – accessibility, diversity, equality, and equity – which are important to address imbalances and bias in academia, in our communities, and globally. The _[UNESCO Recommendations on Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation)_ (See: Draft, CL/4349) demonstrate the connection between Open Science and society.
 
-## Lead by open principles
+## Led by open principles
 
 The community is organised in the style of an academic working group – but with a few _work-in-progress_ principles: working in the spirit of Open Science and Scholarship; organise the community to address diversity and equality; transparency; OpenNoteBook Science; and, full open licencing, attribution, and citation. 
 
