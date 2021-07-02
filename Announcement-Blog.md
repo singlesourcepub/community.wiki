@@ -26,7 +26,7 @@ As a techno/social community we see open-source technologies for SSP as an impor
 A number of activities are organised by the community: 
 
  - a discussion board to act as a place for Q&As and coordination; 
- - as monthly SSPC 'Show & Tell' where participants will be invited to show off their products, projects, and research; lastly 
+ - as monthly SSPC 'Show & Tell' informal events where participants will be invited to show off their products, projects, and research; and lastly 
  - occasional BarCamps / Book Dashes aimed at publishing guides on key SSP topics.
 
 The discussion board is the heart of the community. You're welcome to make announcements, share ideas, or if you have a question about publishing use the Q&A section. We practice OpenNoteBook Science (no insider knowledge) as promoted by [Jean Claude Bradley](https://en.wikipedia.org/wiki/Jean-Claude_Bradley), to this end you will also find on the discussion board the planning for the 'Show & Tell' events.  
