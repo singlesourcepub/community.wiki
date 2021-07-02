@@ -31,7 +31,7 @@ A number of activities are organised by the community:
 
 The discussion board is the heart of the community. You're welcome to make announcements, share ideas, or if you have a question about publishing use the Q&A section. We practice OpenNoteBook Science (no insider knowledge) as promoted by [Jean Claude Bradley](https://en.wikipedia.org/wiki/Jean-Claude_Bradley), to this end you will also find on the discussion board the planning for the 'Show & Tell' events.  
 
-## Challenges of open-source Ttechnology
+## Challenges of open-source technology
 
 The open-source technological field of SSP faces two key challenges: 
 
