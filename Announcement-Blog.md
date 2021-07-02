@@ -36,7 +36,7 @@ The discussion board is the heart of the community. You're welcome to make annou
 The open-source technological field of SSP faces two key challenges: 
 
  - Firstly, neither the market (publishers) or public sector (academia) have not got the basic computational plumbing of document publishing into a workable and sane state – instead collectively we work with half-baked infrastructures and technologies. 
- - Secondly, with Open Science and Scholarship we are entering a welcomed phase where all the digital objects the whole research life cycle have to be taken into account – data, smart figures, code, versioning, translations, and PIDs, etc. To add to the complexity we have 'literate programming' to add to the mix – where written text and executable code are side-by-side in a document such as in 'Jupyter Notebooks'.
+ - Secondly, with Open Science and Scholarship we are entering a welcomed phase where a wider variety of digital objects the whole research life cycle have to be taken into account – data, smart figures, code, versioning, translations, and PIDs, etc. To add to the complexity we have 'literate programming' to add to the mix – where written text and executable code are side-by-side in a document such as in 'Jupyter Notebooks'.
 
 ## Shared Values for Technical Knowledge Infrastructure
 
